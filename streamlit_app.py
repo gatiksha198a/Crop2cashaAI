@@ -231,6 +231,16 @@ st.markdown(
     .buyer-card h3 {margin:.15rem 0; color:#0f8f5b;}
     .buyer-actions {color:#0f8f5b; font-weight:800; font-size:.84rem;}
     .section-title {font-size:1.45rem; color:#12382d; font-weight:900; margin:1.2rem 0 .7rem;}
+    .chart-card {background:rgba(255,255,255,.88); border:1px solid #d2e4d8; border-radius:22px; padding:1rem; min-height:280px; box-shadow:0 14px 42px rgba(31,75,53,.10);}
+    .chart-caption {color:#62756b; font-size:.78rem; font-weight:800; margin-bottom:.8rem;}
+    .demand-bars {height:190px; display:flex; align-items:end; gap:.65rem; padding:.45rem .2rem 0; border-bottom:1px solid #dce9e0;}
+    .demand-bar-wrap {height:100%; flex:1; display:flex; flex-direction:column; justify-content:end; align-items:center; gap:.4rem;}
+    .demand-bar {width:100%; max-width:42px; min-height:10px; border-radius:10px 10px 3px 3px; background:linear-gradient(180deg,#34d399,#0f8f5b); box-shadow:0 7px 13px rgba(15,143,91,.2);}
+    .demand-label {font-size:.7rem; color:#62756b; font-weight:800;}
+    .share-row {margin:.78rem 0;}
+    .share-label {display:flex; justify-content:space-between; gap:.5rem; color:#29483a; font-size:.78rem; font-weight:800; margin-bottom:.3rem;}
+    .share-track {height:10px; background:#e8f3eb; border-radius:999px; overflow:hidden;}
+    .share-fill {height:100%; border-radius:999px; background:linear-gradient(90deg,#f59e0b,#22c55e);}
     div[data-testid="stMetric"] {background:white; border:1px solid #dce9e0; padding:1rem; border-radius:20px; box-shadow:0 10px 30px rgba(31,75,53,.08);}
     div[data-testid="stProgress"] > div > div {background:linear-gradient(90deg,#22c55e,#f59e0b);}
     .footer-note {text-align:center; color:#607166; padding:1rem 0;}
@@ -403,16 +413,25 @@ with buyer_col:
 st.markdown('<div class="section-title">📊 Power BI-style Analytics</div>', unsafe_allow_html=True)
 chart_col, dist_col = st.columns([1.2, 1], gap="large")
 with chart_col:
-    demand = pd.DataFrame({"Month": ["Jan", "Feb", "Mar", "Apr", "May", "Jun"], "Demand Index": [62, 68, 65, 76, 82, 91]})
-    st.area_chart(demand, x="Month", y="Demand Index", height=280)
-with dist_col:
-    distribution = pd.DataFrame(
-        {
-            "Waste Type": ["Rice Straw", "Wheat Straw", "Corn Husk", "Bagasse", "Other"],
-            "Share": [38, 28, 19, 9, 6],
-        }
+    demand_points = [("Jan", 62), ("Feb", 68), ("Mar", 65), ("Apr", 76), ("May", 82), ("Jun", 91)]
+    demand_bars = "".join(
+        f'<div class="demand-bar-wrap"><div class="demand-bar" style="height:{value}%" title="{month}: {value}"></div><span class="demand-label">{month}</span></div>'
+        for month, value in demand_points
     )
-    st.bar_chart(distribution, x="Waste Type", y="Share", height=280)
+    st.markdown(
+        f'<div class="chart-card"><div class="chart-caption">Monthly demand index · June forecast: 91</div><div class="demand-bars">{demand_bars}</div></div>',
+        unsafe_allow_html=True,
+    )
+with dist_col:
+    distribution_points = [("Rice Straw", 38), ("Wheat Straw", 28), ("Corn Husk", 19), ("Bagasse", 9), ("Other", 6)]
+    distribution_bars = "".join(
+        f'<div class="share-row"><div class="share-label"><span>{name}</span><span>{share}%</span></div><div class="share-track"><div class="share-fill" style="width:{share}%"></div></div></div>'
+        for name, share in distribution_points
+    )
+    st.markdown(
+        f'<div class="chart-card"><div class="chart-caption">Waste opportunity mix</div>{distribution_bars}</div>',
+        unsafe_allow_html=True,
+    )
 
 st.markdown('<div class="section-title">🤖 Kheti Mitra AI Assistant</div>', unsafe_allow_html=True)
 question = st.chat_input("Ask: Tell me profit, show buyers, suggest business idea...")
