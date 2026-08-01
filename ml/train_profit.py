@@ -1,5 +1,6 @@
 """Select the best validated profit regressor and persist it."""
 def train(csv_path='data/profit_training.csv'):
+    from pathlib import Path
     import joblib, pandas as pd
     from sklearn.compose import ColumnTransformer
     from sklearn.ensemble import RandomForestRegressor, GradientBoostingRegressor
@@ -12,6 +13,6 @@ def train(csv_path='data/profit_training.csv'):
     models=[RandomForestRegressor(n_estimators=250,random_state=42),GradientBoostingRegressor(random_state=42)]; scored=[]
     for model in models:
         pipe=make_pipeline(prep,model); pipe.fit(X1,y1); scored.append((mean_absolute_error(y2,pipe.predict(X2)),pipe))
-    best=min(scored,key=lambda x:x[0]); joblib.dump(best[1],'models/profit_model.joblib'); print({'MAE':best[0]})
+    best=min(scored,key=lambda x:x[0]); Path('models').mkdir(exist_ok=True); joblib.dump(best[1],'models/profit_model.joblib'); print({'MAE':best[0]})
 
 if __name__=='__main__': train()

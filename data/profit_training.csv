@@ -1,0 +1,841 @@
+waste_type,quantity_kg,state,demand_index,profit
+Rice Straw,4175,Punjab,62,20689.9
+Rice Straw,1525,Punjab,63,7572.79
+Rice Straw,3575,Punjab,60,17149.42
+Rice Straw,675,Punjab,68,3445.68
+Rice Straw,3675,Punjab,67,18200.17
+Rice Straw,2775,Punjab,69,13637.48
+Rice Straw,125,Punjab,65,501.17
+Rice Straw,1075,Punjab,68,5133.27
+Rice Straw,675,Punjab,79,3680.85
+Rice Straw,3950,Punjab,71,19616.27
+Rice Straw,3525,Punjab,62,16975.24
+Rice Straw,3625,Punjab,73,17971.91
+Rice Straw,2400,Punjab,91,12072.12
+Rice Straw,4325,Punjab,69,21609.55
+Rice Straw,1575,Punjab,61,7731.08
+Rice Straw,2425,Punjab,65,11817.5
+Rice Straw,1800,Punjab,98,9305.82
+Rice Straw,1175,Punjab,89,5704.68
+Rice Straw,2525,Punjab,72,12476.59
+Rice Straw,3650,Punjab,69,18242.62
+Rice Straw,450,Punjab,69,2423.03
+Rice Straw,2650,Punjab,72,13676.98
+Rice Straw,3725,Punjab,75,18802.72
+Rice Straw,4200,Punjab,84,21242.95
+Rice Straw,4850,Haryana,90,25526.51
+Rice Straw,2825,Haryana,92,14672.87
+Rice Straw,975,Haryana,87,5263.59
+Rice Straw,800,Haryana,64,4236.42
+Rice Straw,2800,Haryana,93,14825.9
+Rice Straw,3075,Haryana,88,16214.23
+Rice Straw,150,Haryana,98,914.91
+Rice Straw,3525,Haryana,72,17761.27
+Rice Straw,1975,Haryana,82,9993.23
+Rice Straw,4700,Haryana,71,23828.12
+Rice Straw,3325,Haryana,61,16419.34
+Rice Straw,4175,Haryana,87,21451.18
+Rice Straw,4975,Haryana,65,25372.92
+Rice Straw,3475,Haryana,55,17313.48
+Rice Straw,800,Haryana,78,4306.2
+Rice Straw,2050,Haryana,70,10867.61
+Rice Straw,600,Haryana,60,3219.04
+Rice Straw,4950,Haryana,89,25401.32
+Rice Straw,3125,Haryana,90,16544.71
+Rice Straw,3975,Haryana,82,20593.89
+Rice Straw,4925,Haryana,67,24781.29
+Rice Straw,4375,Haryana,96,23442.51
+Rice Straw,2975,Haryana,62,14831.94
+Rice Straw,225,Haryana,92,1240.56
+Rice Straw,125,Uttar Pradesh,59,331.72
+Rice Straw,525,Uttar Pradesh,57,2369.67
+Rice Straw,1600,Uttar Pradesh,72,8149.93
+Rice Straw,925,Uttar Pradesh,91,4780.83
+Rice Straw,3125,Uttar Pradesh,81,16459.89
+Rice Straw,2850,Uttar Pradesh,77,15060.49
+Rice Straw,4750,Uttar Pradesh,58,24672.29
+Rice Straw,725,Uttar Pradesh,58,3633.35
+Rice Straw,775,Uttar Pradesh,70,4119.31
+Rice Straw,975,Uttar Pradesh,82,5205.08
+Rice Straw,575,Uttar Pradesh,83,3280.0
+Rice Straw,725,Uttar Pradesh,58,3744.94
+Rice Straw,175,Uttar Pradesh,60,1135.79
+Rice Straw,1150,Uttar Pradesh,81,5905.69
+Rice Straw,2650,Uttar Pradesh,58,13445.37
+Rice Straw,2575,Uttar Pradesh,71,13512.87
+Rice Straw,1925,Uttar Pradesh,82,10329.69
+Rice Straw,3650,Uttar Pradesh,97,19397.98
+Rice Straw,1975,Uttar Pradesh,68,10212.79
+Rice Straw,3550,Uttar Pradesh,58,17833.1
+Rice Straw,3825,Uttar Pradesh,85,20649.6
+Rice Straw,1100,Uttar Pradesh,58,5289.96
+Rice Straw,1275,Uttar Pradesh,59,6679.09
+Rice Straw,1600,Uttar Pradesh,80,8852.53
+Rice Straw,1675,Rajasthan,92,9298.91
+Rice Straw,2775,Rajasthan,97,15384.28
+Rice Straw,1750,Rajasthan,68,9185.27
+Rice Straw,1775,Rajasthan,80,9852.95
+Rice Straw,3025,Rajasthan,75,16427.05
+Rice Straw,150,Rajasthan,84,860.38
+Rice Straw,725,Rajasthan,59,3833.59
+Rice Straw,925,Rajasthan,77,5215.42
+Rice Straw,2450,Rajasthan,73,13563.27
+Rice Straw,4600,Rajasthan,74,25061.8
+Rice Straw,4275,Rajasthan,88,24029.45
+Rice Straw,2000,Rajasthan,97,11496.51
+Rice Straw,1775,Rajasthan,62,9480.98
+Rice Straw,1075,Rajasthan,72,5617.11
+Rice Straw,2275,Rajasthan,68,12350.43
+Rice Straw,3325,Rajasthan,86,18625.46
+Rice Straw,425,Rajasthan,60,2471.7
+Rice Straw,375,Rajasthan,55,1724.33
+Rice Straw,1775,Rajasthan,65,9427.1
+Rice Straw,2825,Rajasthan,90,15473.44
+Rice Straw,4500,Rajasthan,64,24153.6
+Rice Straw,3825,Rajasthan,90,21006.78
+Rice Straw,2050,Rajasthan,78,11185.6
+Rice Straw,350,Rajasthan,77,1735.65
+Rice Straw,750,Madhya Pradesh,77,4394.24
+Rice Straw,2700,Madhya Pradesh,94,15487.3
+Rice Straw,1600,Madhya Pradesh,65,8831.68
+Rice Straw,2725,Madhya Pradesh,56,15146.42
+Rice Straw,2725,Madhya Pradesh,97,15554.66
+Rice Straw,1800,Madhya Pradesh,65,9471.63
+Rice Straw,325,Madhya Pradesh,85,2057.01
+Rice Straw,3025,Madhya Pradesh,77,17078.39
+Rice Straw,1550,Madhya Pradesh,69,8413.16
+Rice Straw,2200,Madhya Pradesh,72,12320.03
+Rice Straw,1875,Madhya Pradesh,77,10285.26
+Rice Straw,3525,Madhya Pradesh,76,19004.08
+Rice Straw,1750,Madhya Pradesh,66,9884.73
+Rice Straw,325,Madhya Pradesh,61,1652.52
+Rice Straw,2100,Madhya Pradesh,82,11692.39
+Rice Straw,2550,Madhya Pradesh,91,14203.47
+Rice Straw,2875,Madhya Pradesh,55,15702.28
+Rice Straw,4475,Madhya Pradesh,97,25622.14
+Rice Straw,4350,Madhya Pradesh,76,24121.24
+Rice Straw,875,Madhya Pradesh,74,4949.86
+Rice Straw,2175,Madhya Pradesh,80,12076.96
+Rice Straw,1325,Madhya Pradesh,81,7265.72
+Rice Straw,4875,Madhya Pradesh,66,26426.19
+Rice Straw,3600,Madhya Pradesh,55,19316.44
+Wheat Straw,3800,Punjab,93,16657.77
+Wheat Straw,2925,Punjab,98,13090.78
+Wheat Straw,4800,Punjab,65,20156.9
+Wheat Straw,4325,Punjab,95,18773.51
+Wheat Straw,4900,Punjab,70,20667.52
+Wheat Straw,1350,Punjab,64,5648.77
+Wheat Straw,3125,Punjab,94,13349.9
+Wheat Straw,2750,Punjab,95,12288.0
+Wheat Straw,2550,Punjab,86,10940.54
+Wheat Straw,4500,Punjab,55,18884.9
+Wheat Straw,775,Punjab,82,3615.54
+Wheat Straw,4550,Punjab,88,20010.76
+Wheat Straw,875,Punjab,84,3837.65
+Wheat Straw,3475,Punjab,90,15541.14
+Wheat Straw,2925,Punjab,94,13064.43
+Wheat Straw,2825,Punjab,90,12200.3
+Wheat Straw,3125,Punjab,83,13543.03
+Wheat Straw,4175,Punjab,72,17780.08
+Wheat Straw,4100,Punjab,70,17393.84
+Wheat Straw,1925,Punjab,70,8180.08
+Wheat Straw,3550,Punjab,60,14997.06
+Wheat Straw,4525,Punjab,64,18783.09
+Wheat Straw,2700,Punjab,76,11577.85
+Wheat Straw,1400,Punjab,81,6293.28
+Wheat Straw,4550,Haryana,56,19588.13
+Wheat Straw,2525,Haryana,85,11396.14
+Wheat Straw,4900,Haryana,79,21866.04
+Wheat Straw,2775,Haryana,89,12438.64
+Wheat Straw,3950,Haryana,69,17191.24
+Wheat Straw,3200,Haryana,56,13979.32
+Wheat Straw,2675,Haryana,65,11845.93
+Wheat Straw,4075,Haryana,89,18566.96
+Wheat Straw,3700,Haryana,97,17196.7
+Wheat Straw,950,Haryana,84,4129.26
+Wheat Straw,2175,Haryana,68,9437.76
+Wheat Straw,2525,Haryana,72,11271.18
+Wheat Straw,1700,Haryana,60,7557.41
+Wheat Straw,425,Haryana,77,1600.64
+Wheat Straw,4250,Haryana,57,18524.98
+Wheat Straw,1375,Haryana,56,5726.9
+Wheat Straw,3125,Haryana,97,14714.0
+Wheat Straw,3075,Haryana,71,13186.41
+Wheat Straw,3975,Haryana,62,16898.01
+Wheat Straw,2075,Haryana,61,9291.55
+Wheat Straw,3775,Haryana,98,16899.01
+Wheat Straw,4675,Haryana,67,20891.6
+Wheat Straw,4100,Haryana,70,18451.59
+Wheat Straw,4475,Haryana,93,20280.11
+Wheat Straw,3700,Uttar Pradesh,57,16438.18
+Wheat Straw,2450,Uttar Pradesh,59,10779.7
+Wheat Straw,2775,Uttar Pradesh,86,13260.16
+Wheat Straw,4150,Uttar Pradesh,84,18894.39
+Wheat Straw,4775,Uttar Pradesh,88,21566.13
+Wheat Straw,3525,Uttar Pradesh,85,16459.08
+Wheat Straw,3875,Uttar Pradesh,72,17446.85
+Wheat Straw,650,Uttar Pradesh,72,2724.8
+Wheat Straw,3050,Uttar Pradesh,91,14003.28
+Wheat Straw,275,Uttar Pradesh,86,1029.88
+Wheat Straw,1450,Uttar Pradesh,77,6426.88
+Wheat Straw,3900,Uttar Pradesh,72,17619.23
+Wheat Straw,1300,Uttar Pradesh,60,5770.52
+Wheat Straw,3650,Uttar Pradesh,70,16467.1
+Wheat Straw,3225,Uttar Pradesh,83,14374.43
+Wheat Straw,1500,Uttar Pradesh,80,6677.92
+Wheat Straw,3800,Uttar Pradesh,78,17357.44
+Wheat Straw,2800,Uttar Pradesh,90,13171.42
+Wheat Straw,1825,Uttar Pradesh,74,8075.44
+Wheat Straw,1325,Uttar Pradesh,75,6113.86
+Wheat Straw,4975,Uttar Pradesh,66,22712.82
+Wheat Straw,1850,Uttar Pradesh,92,8475.76
+Wheat Straw,1900,Uttar Pradesh,61,8236.38
+Wheat Straw,2400,Uttar Pradesh,66,10983.71
+Wheat Straw,900,Rajasthan,72,3920.82
+Wheat Straw,1950,Rajasthan,63,9075.74
+Wheat Straw,750,Rajasthan,55,3371.97
+Wheat Straw,2900,Rajasthan,76,13336.32
+Wheat Straw,3150,Rajasthan,62,14202.93
+Wheat Straw,550,Rajasthan,91,2290.79
+Wheat Straw,1050,Rajasthan,91,4631.15
+Wheat Straw,1675,Rajasthan,62,7594.32
+Wheat Straw,3900,Rajasthan,94,18772.43
+Wheat Straw,2975,Rajasthan,83,14142.27
+Wheat Straw,2825,Rajasthan,74,12799.17
+Wheat Straw,4825,Rajasthan,61,21540.98
+Wheat Straw,1450,Rajasthan,71,6442.09
+Wheat Straw,1200,Rajasthan,90,5420.29
+Wheat Straw,2975,Rajasthan,93,13858.26
+Wheat Straw,1925,Rajasthan,73,8850.32
+Wheat Straw,4475,Rajasthan,69,20600.31
+Wheat Straw,4100,Rajasthan,92,19715.62
+Wheat Straw,2800,Rajasthan,62,12901.86
+Wheat Straw,1800,Rajasthan,64,8138.07
+Wheat Straw,2050,Rajasthan,93,9740.89
+Wheat Straw,1925,Rajasthan,83,9290.81
+Wheat Straw,4575,Rajasthan,80,21145.5
+Wheat Straw,3250,Rajasthan,83,15161.26
+Wheat Straw,2850,Madhya Pradesh,75,13221.75
+Wheat Straw,1550,Madhya Pradesh,98,7590.83
+Wheat Straw,225,Madhya Pradesh,98,1148.1
+Wheat Straw,4975,Madhya Pradesh,66,23586.19
+Wheat Straw,1875,Madhya Pradesh,66,8662.27
+Wheat Straw,3225,Madhya Pradesh,60,15038.13
+Wheat Straw,2150,Madhya Pradesh,97,10432.02
+Wheat Straw,2725,Madhya Pradesh,86,13578.55
+Wheat Straw,4950,Madhya Pradesh,90,24111.95
+Wheat Straw,1700,Madhya Pradesh,75,8394.83
+Wheat Straw,3375,Madhya Pradesh,55,15639.79
+Wheat Straw,2725,Madhya Pradesh,58,12741.47
+Wheat Straw,4925,Madhya Pradesh,86,23920.68
+Wheat Straw,1400,Madhya Pradesh,72,6942.52
+Wheat Straw,2900,Madhya Pradesh,86,14519.77
+Wheat Straw,3975,Madhya Pradesh,70,18588.63
+Wheat Straw,175,Madhya Pradesh,90,660.57
+Wheat Straw,825,Madhya Pradesh,84,4031.59
+Wheat Straw,1075,Madhya Pradesh,86,4988.28
+Wheat Straw,4600,Madhya Pradesh,72,21903.81
+Wheat Straw,3100,Madhya Pradesh,70,14464.29
+Wheat Straw,1300,Madhya Pradesh,93,6609.35
+Wheat Straw,525,Madhya Pradesh,72,2722.38
+Wheat Straw,2275,Madhya Pradesh,87,10748.7
+Corn Husk,4725,Punjab,74,24668.79
+Corn Husk,4300,Punjab,86,22697.44
+Corn Husk,3175,Punjab,77,17067.64
+Corn Husk,2500,Punjab,84,13412.7
+Corn Husk,4550,Punjab,70,23599.29
+Corn Husk,2725,Punjab,57,14101.82
+Corn Husk,2525,Punjab,79,13378.52
+Corn Husk,4250,Punjab,64,21773.71
+Corn Husk,3300,Punjab,92,17611.0
+Corn Husk,2900,Punjab,61,14972.76
+Corn Husk,4700,Punjab,64,24615.71
+Corn Husk,1075,Punjab,59,5885.57
+Corn Husk,2250,Punjab,94,12193.0
+Corn Husk,2200,Punjab,98,11732.54
+Corn Husk,2125,Punjab,95,11603.21
+Corn Husk,3550,Punjab,57,18025.29
+Corn Husk,4475,Punjab,73,23327.84
+Corn Husk,2875,Punjab,61,14899.03
+Corn Husk,725,Punjab,83,3765.96
+Corn Husk,275,Punjab,57,1114.02
+Corn Husk,2375,Punjab,78,12426.24
+Corn Husk,2725,Punjab,91,14364.76
+Corn Husk,1200,Punjab,60,6100.14
+Corn Husk,4450,Punjab,70,23378.64
+Corn Husk,1575,Haryana,84,8562.71
+Corn Husk,4350,Haryana,55,22615.56
+Corn Husk,1925,Haryana,98,10422.57
+Corn Husk,2300,Haryana,92,13134.42
+Corn Husk,4500,Haryana,71,24136.22
+Corn Husk,2550,Haryana,85,14079.92
+Corn Husk,2375,Haryana,91,13352.84
+Corn Husk,225,Haryana,97,913.07
+Corn Husk,4475,Haryana,58,23547.68
+Corn Husk,1925,Haryana,69,10203.33
+Corn Husk,4150,Haryana,67,22275.55
+Corn Husk,4700,Haryana,97,25778.4
+Corn Husk,700,Haryana,95,3737.78
+Corn Husk,2900,Haryana,57,15457.97
+Corn Husk,675,Haryana,73,3606.87
+Corn Husk,1375,Haryana,63,7524.31
+Corn Husk,2425,Haryana,88,13194.07
+Corn Husk,1150,Haryana,71,6422.99
+Corn Husk,1975,Haryana,76,10582.04
+Corn Husk,575,Haryana,64,2851.56
+Corn Husk,4425,Haryana,98,24637.5
+Corn Husk,3650,Haryana,78,20028.78
+Corn Husk,1775,Haryana,89,9811.41
+Corn Husk,4875,Haryana,98,27308.23
+Corn Husk,4175,Uttar Pradesh,78,23382.58
+Corn Husk,250,Uttar Pradesh,94,1449.35
+Corn Husk,4000,Uttar Pradesh,69,22041.22
+Corn Husk,3050,Uttar Pradesh,74,16574.79
+Corn Husk,375,Uttar Pradesh,57,2042.31
+Corn Husk,700,Uttar Pradesh,70,3561.45
+Corn Husk,3000,Uttar Pradesh,78,16812.5
+Corn Husk,3550,Uttar Pradesh,81,19980.05
+Corn Husk,2750,Uttar Pradesh,96,15877.84
+Corn Husk,2700,Uttar Pradesh,72,15070.43
+Corn Husk,2925,Uttar Pradesh,83,16437.82
+Corn Husk,725,Uttar Pradesh,98,4445.72
+Corn Husk,4225,Uttar Pradesh,77,23699.01
+Corn Husk,875,Uttar Pradesh,84,4778.4
+Corn Husk,4175,Uttar Pradesh,93,23078.47
+Corn Husk,2225,Uttar Pradesh,70,12292.53
+Corn Husk,1400,Uttar Pradesh,59,7574.02
+Corn Husk,3850,Uttar Pradesh,68,20798.02
+Corn Husk,1025,Uttar Pradesh,93,6166.78
+Corn Husk,1025,Uttar Pradesh,63,5807.61
+Corn Husk,800,Uttar Pradesh,97,4262.37
+Corn Husk,2375,Uttar Pradesh,70,12733.14
+Corn Husk,1775,Uttar Pradesh,58,9703.7
+Corn Husk,825,Uttar Pradesh,59,4686.27
+Corn Husk,3375,Rajasthan,92,19877.29
+Corn Husk,4025,Rajasthan,57,22520.9
+Corn Husk,4300,Rajasthan,88,25151.66
+Corn Husk,275,Rajasthan,58,1751.29
+Corn Husk,2825,Rajasthan,98,16909.48
+Corn Husk,2925,Rajasthan,59,15989.08
+Corn Husk,1025,Rajasthan,59,5871.55
+Corn Husk,3825,Rajasthan,90,21983.61
+Corn Husk,3900,Rajasthan,88,22729.42
+Corn Husk,2850,Rajasthan,61,15525.03
+Corn Husk,4275,Rajasthan,96,24764.26
+Corn Husk,1475,Rajasthan,82,8299.66
+Corn Husk,2250,Rajasthan,84,13164.87
+Corn Husk,2100,Rajasthan,82,11966.27
+Corn Husk,1075,Rajasthan,98,5922.55
+Corn Husk,625,Rajasthan,60,3669.71
+Corn Husk,2475,Rajasthan,63,13915.49
+Corn Husk,3675,Rajasthan,90,21181.77
+Corn Husk,2350,Rajasthan,97,13530.73
+Corn Husk,4700,Rajasthan,58,25871.18
+Corn Husk,2350,Rajasthan,61,12910.8
+Corn Husk,4300,Rajasthan,85,24740.23
+Corn Husk,3650,Rajasthan,78,20960.04
+Corn Husk,1525,Rajasthan,82,9005.24
+Corn Husk,4075,Madhya Pradesh,94,24278.33
+Corn Husk,3975,Madhya Pradesh,97,23463.46
+Corn Husk,1250,Madhya Pradesh,72,7089.5
+Corn Husk,2250,Madhya Pradesh,77,13617.63
+Corn Husk,3700,Madhya Pradesh,97,22017.02
+Corn Husk,4150,Madhya Pradesh,56,23946.35
+Corn Husk,2500,Madhya Pradesh,81,14483.42
+Corn Husk,2075,Madhya Pradesh,75,12057.69
+Corn Husk,625,Madhya Pradesh,58,3783.69
+Corn Husk,400,Madhya Pradesh,98,2392.71
+Corn Husk,2800,Madhya Pradesh,86,16460.03
+Corn Husk,1475,Madhya Pradesh,87,8791.13
+Corn Husk,1900,Madhya Pradesh,98,11347.83
+Corn Husk,4350,Madhya Pradesh,74,25626.09
+Corn Husk,3925,Madhya Pradesh,58,22605.06
+Corn Husk,1450,Madhya Pradesh,63,8118.31
+Corn Husk,850,Madhya Pradesh,55,4785.4
+Corn Husk,925,Madhya Pradesh,79,5232.12
+Corn Husk,3675,Madhya Pradesh,97,21558.46
+Corn Husk,4825,Madhya Pradesh,57,27535.19
+Corn Husk,575,Madhya Pradesh,75,3399.67
+Corn Husk,4625,Madhya Pradesh,95,27482.38
+Corn Husk,225,Madhya Pradesh,75,1639.34
+Corn Husk,3025,Madhya Pradesh,78,18180.69
+Sugarcane Bagasse,1650,Punjab,82,5714.81
+Sugarcane Bagasse,2625,Punjab,74,8721.49
+Sugarcane Bagasse,1175,Punjab,59,3674.59
+Sugarcane Bagasse,3350,Punjab,67,11097.93
+Sugarcane Bagasse,4750,Punjab,96,16389.91
+Sugarcane Bagasse,1025,Punjab,71,3609.99
+Sugarcane Bagasse,4950,Punjab,96,18049.64
+Sugarcane Bagasse,4100,Punjab,86,14343.49
+Sugarcane Bagasse,3800,Punjab,83,13363.53
+Sugarcane Bagasse,4200,Punjab,95,14421.51
+Sugarcane Bagasse,4100,Punjab,75,13950.55
+Sugarcane Bagasse,2925,Punjab,95,10223.99
+Sugarcane Bagasse,450,Punjab,77,1415.55
+Sugarcane Bagasse,2975,Punjab,57,10362.62
+Sugarcane Bagasse,575,Punjab,96,2251.53
+Sugarcane Bagasse,4025,Punjab,93,14119.17
+Sugarcane Bagasse,3625,Punjab,57,12381.25
+Sugarcane Bagasse,4250,Punjab,67,14509.12
+Sugarcane Bagasse,1050,Punjab,58,3745.88
+Sugarcane Bagasse,2275,Punjab,60,7420.72
+Sugarcane Bagasse,1675,Punjab,83,5724.08
+Sugarcane Bagasse,4000,Punjab,65,13906.03
+Sugarcane Bagasse,2575,Punjab,81,8945.54
+Sugarcane Bagasse,425,Punjab,95,1186.15
+Sugarcane Bagasse,700,Haryana,90,2350.69
+Sugarcane Bagasse,4725,Haryana,97,16944.26
+Sugarcane Bagasse,1050,Haryana,76,3877.03
+Sugarcane Bagasse,2325,Haryana,74,8188.7
+Sugarcane Bagasse,2600,Haryana,63,9296.04
+Sugarcane Bagasse,2075,Haryana,90,7699.06
+Sugarcane Bagasse,900,Haryana,97,3556.42
+Sugarcane Bagasse,4475,Haryana,88,16400.61
+Sugarcane Bagasse,3350,Haryana,78,11928.6
+Sugarcane Bagasse,1450,Haryana,76,5027.98
+Sugarcane Bagasse,1525,Haryana,63,5214.27
+Sugarcane Bagasse,725,Haryana,87,2807.04
+Sugarcane Bagasse,3450,Haryana,57,12065.32
+Sugarcane Bagasse,4050,Haryana,63,13759.63
+Sugarcane Bagasse,1250,Haryana,94,4236.3
+Sugarcane Bagasse,2900,Haryana,57,10135.59
+Sugarcane Bagasse,1600,Haryana,83,5856.03
+Sugarcane Bagasse,2950,Haryana,69,10172.13
+Sugarcane Bagasse,3100,Haryana,67,11178.24
+Sugarcane Bagasse,2900,Haryana,84,10444.12
+Sugarcane Bagasse,3300,Haryana,88,11634.53
+Sugarcane Bagasse,1375,Haryana,93,4852.19
+Sugarcane Bagasse,4200,Haryana,85,14846.54
+Sugarcane Bagasse,750,Haryana,88,2506.65
+Sugarcane Bagasse,4975,Uttar Pradesh,65,18194.35
+Sugarcane Bagasse,1025,Uttar Pradesh,82,4084.51
+Sugarcane Bagasse,2975,Uttar Pradesh,77,10575.64
+Sugarcane Bagasse,2625,Uttar Pradesh,87,9614.39
+Sugarcane Bagasse,600,Uttar Pradesh,78,2074.24
+Sugarcane Bagasse,725,Uttar Pradesh,96,2464.5
+Sugarcane Bagasse,325,Uttar Pradesh,73,1136.84
+Sugarcane Bagasse,975,Uttar Pradesh,85,3235.8
+Sugarcane Bagasse,600,Uttar Pradesh,56,2369.91
+Sugarcane Bagasse,3600,Uttar Pradesh,93,13056.47
+Sugarcane Bagasse,1925,Uttar Pradesh,70,6652.99
+Sugarcane Bagasse,2775,Uttar Pradesh,95,10177.73
+Sugarcane Bagasse,800,Uttar Pradesh,86,2589.59
+Sugarcane Bagasse,3375,Uttar Pradesh,91,12335.26
+Sugarcane Bagasse,2825,Uttar Pradesh,55,9731.42
+Sugarcane Bagasse,2750,Uttar Pradesh,66,9487.8
+Sugarcane Bagasse,2400,Uttar Pradesh,59,8396.23
+Sugarcane Bagasse,3325,Uttar Pradesh,90,12736.53
+Sugarcane Bagasse,375,Uttar Pradesh,95,1309.97
+Sugarcane Bagasse,4875,Uttar Pradesh,56,16985.53
+Sugarcane Bagasse,1625,Uttar Pradesh,97,6217.08
+Sugarcane Bagasse,4800,Uttar Pradesh,76,17514.96
+Sugarcane Bagasse,2250,Uttar Pradesh,96,8658.19
+Sugarcane Bagasse,3050,Uttar Pradesh,85,11353.3
+Sugarcane Bagasse,500,Rajasthan,84,1698.87
+Sugarcane Bagasse,1375,Rajasthan,57,4883.34
+Sugarcane Bagasse,2625,Rajasthan,89,9611.25
+Sugarcane Bagasse,4225,Rajasthan,67,15889.72
+Sugarcane Bagasse,400,Rajasthan,96,1271.97
+Sugarcane Bagasse,2450,Rajasthan,82,9231.14
+Sugarcane Bagasse,2550,Rajasthan,76,9326.02
+Sugarcane Bagasse,3275,Rajasthan,78,12046.91
+Sugarcane Bagasse,625,Rajasthan,82,2446.98
+Sugarcane Bagasse,1250,Rajasthan,89,4481.36
+Sugarcane Bagasse,2175,Rajasthan,97,8328.41
+Sugarcane Bagasse,4675,Rajasthan,82,17676.06
+Sugarcane Bagasse,2950,Rajasthan,57,10897.49
+Sugarcane Bagasse,4025,Rajasthan,82,15533.53
+Sugarcane Bagasse,450,Rajasthan,59,1560.28
+Sugarcane Bagasse,3375,Rajasthan,98,12728.15
+Sugarcane Bagasse,3975,Rajasthan,98,14740.65
+Sugarcane Bagasse,525,Rajasthan,70,1824.53
+Sugarcane Bagasse,2550,Rajasthan,91,9575.81
+Sugarcane Bagasse,2975,Rajasthan,78,11322.3
+Sugarcane Bagasse,3750,Rajasthan,63,13618.51
+Sugarcane Bagasse,4250,Rajasthan,72,15581.75
+Sugarcane Bagasse,4800,Rajasthan,66,17532.84
+Sugarcane Bagasse,3675,Rajasthan,62,13354.25
+Sugarcane Bagasse,2950,Madhya Pradesh,68,10792.09
+Sugarcane Bagasse,3225,Madhya Pradesh,67,12548.13
+Sugarcane Bagasse,2975,Madhya Pradesh,66,11003.4
+Sugarcane Bagasse,650,Madhya Pradesh,98,2851.29
+Sugarcane Bagasse,4350,Madhya Pradesh,77,16522.72
+Sugarcane Bagasse,1950,Madhya Pradesh,74,7475.27
+Sugarcane Bagasse,4575,Madhya Pradesh,95,17963.34
+Sugarcane Bagasse,1525,Madhya Pradesh,62,5817.48
+Sugarcane Bagasse,1600,Madhya Pradesh,86,6311.9
+Sugarcane Bagasse,2450,Madhya Pradesh,84,9378.9
+Sugarcane Bagasse,4000,Madhya Pradesh,60,15074.85
+Sugarcane Bagasse,4675,Madhya Pradesh,85,18202.98
+Sugarcane Bagasse,3775,Madhya Pradesh,59,14118.91
+Sugarcane Bagasse,550,Madhya Pradesh,83,2130.17
+Sugarcane Bagasse,900,Madhya Pradesh,90,3254.94
+Sugarcane Bagasse,925,Madhya Pradesh,82,3810.94
+Sugarcane Bagasse,875,Madhya Pradesh,88,3191.16
+Sugarcane Bagasse,2150,Madhya Pradesh,69,8470.35
+Sugarcane Bagasse,1900,Madhya Pradesh,60,7244.7
+Sugarcane Bagasse,3625,Madhya Pradesh,72,13778.18
+Sugarcane Bagasse,3500,Madhya Pradesh,60,12828.28
+Sugarcane Bagasse,3800,Madhya Pradesh,64,14501.36
+Sugarcane Bagasse,3950,Madhya Pradesh,76,14930.24
+Sugarcane Bagasse,275,Madhya Pradesh,60,1141.02
+Cotton Stalk,3775,Punjab,71,16606.61
+Cotton Stalk,2750,Punjab,94,12335.63
+Cotton Stalk,4100,Punjab,89,18816.38
+Cotton Stalk,3175,Punjab,70,13844.82
+Cotton Stalk,2000,Punjab,84,8723.78
+Cotton Stalk,2900,Punjab,81,12651.98
+Cotton Stalk,3975,Punjab,64,17489.5
+Cotton Stalk,4775,Punjab,77,20437.12
+Cotton Stalk,2450,Punjab,87,10793.65
+Cotton Stalk,3075,Punjab,62,13220.54
+Cotton Stalk,700,Punjab,58,2949.75
+Cotton Stalk,4025,Punjab,81,18251.51
+Cotton Stalk,1100,Punjab,75,4916.62
+Cotton Stalk,1300,Punjab,65,5650.11
+Cotton Stalk,3275,Punjab,74,14094.06
+Cotton Stalk,2600,Punjab,87,11449.72
+Cotton Stalk,3825,Punjab,77,16978.06
+Cotton Stalk,3900,Punjab,96,17371.41
+Cotton Stalk,150,Punjab,61,916.53
+Cotton Stalk,4750,Punjab,78,20677.94
+Cotton Stalk,2650,Punjab,58,11144.38
+Cotton Stalk,3625,Punjab,73,16139.37
+Cotton Stalk,4975,Punjab,90,22823.41
+Cotton Stalk,4450,Punjab,94,20657.17
+Cotton Stalk,2600,Haryana,78,11554.81
+Cotton Stalk,2425,Haryana,64,10910.98
+Cotton Stalk,3300,Haryana,57,14526.23
+Cotton Stalk,2225,Haryana,85,9927.66
+Cotton Stalk,3375,Haryana,63,15167.6
+Cotton Stalk,1125,Haryana,80,5195.04
+Cotton Stalk,2000,Haryana,92,9515.21
+Cotton Stalk,3500,Haryana,86,15780.46
+Cotton Stalk,200,Haryana,78,638.69
+Cotton Stalk,2750,Haryana,92,13058.88
+Cotton Stalk,4500,Haryana,95,21172.5
+Cotton Stalk,4275,Haryana,92,19841.63
+Cotton Stalk,3825,Haryana,85,17787.56
+Cotton Stalk,4050,Haryana,79,18733.87
+Cotton Stalk,300,Haryana,91,1089.31
+Cotton Stalk,200,Haryana,83,674.49
+Cotton Stalk,4500,Haryana,68,20387.06
+Cotton Stalk,3100,Haryana,58,13596.73
+Cotton Stalk,3675,Haryana,75,16293.93
+Cotton Stalk,2500,Haryana,75,11082.53
+Cotton Stalk,3500,Haryana,76,15923.19
+Cotton Stalk,4700,Haryana,98,21899.55
+Cotton Stalk,4000,Haryana,85,18315.91
+Cotton Stalk,3650,Haryana,74,16947.64
+Cotton Stalk,2000,Uttar Pradesh,73,9313.84
+Cotton Stalk,3225,Uttar Pradesh,75,14998.76
+Cotton Stalk,4700,Uttar Pradesh,72,21903.17
+Cotton Stalk,3575,Uttar Pradesh,79,16361.02
+Cotton Stalk,2300,Uttar Pradesh,64,10431.55
+Cotton Stalk,4650,Uttar Pradesh,60,21196.06
+Cotton Stalk,1725,Uttar Pradesh,85,8406.27
+Cotton Stalk,1825,Uttar Pradesh,90,8315.19
+Cotton Stalk,4025,Uttar Pradesh,92,18920.5
+Cotton Stalk,3475,Uttar Pradesh,69,15589.67
+Cotton Stalk,2725,Uttar Pradesh,76,12273.62
+Cotton Stalk,975,Uttar Pradesh,55,4663.57
+Cotton Stalk,1100,Uttar Pradesh,81,5378.43
+Cotton Stalk,3125,Uttar Pradesh,85,14779.19
+Cotton Stalk,1925,Uttar Pradesh,75,8677.27
+Cotton Stalk,5000,Uttar Pradesh,60,22408.76
+Cotton Stalk,4825,Uttar Pradesh,57,21293.18
+Cotton Stalk,1225,Uttar Pradesh,57,5375.64
+Cotton Stalk,3250,Uttar Pradesh,66,14985.83
+Cotton Stalk,1950,Uttar Pradesh,57,9020.02
+Cotton Stalk,775,Uttar Pradesh,76,3964.88
+Cotton Stalk,3575,Uttar Pradesh,88,17162.22
+Cotton Stalk,3325,Uttar Pradesh,84,15926.25
+Cotton Stalk,2200,Uttar Pradesh,65,10086.18
+Cotton Stalk,4675,Rajasthan,66,22200.95
+Cotton Stalk,1975,Rajasthan,91,9316.16
+Cotton Stalk,4000,Rajasthan,95,19492.7
+Cotton Stalk,3375,Rajasthan,75,16378.96
+Cotton Stalk,1275,Rajasthan,63,6275.01
+Cotton Stalk,125,Rajasthan,71,556.06
+Cotton Stalk,1800,Rajasthan,76,8779.04
+Cotton Stalk,150,Rajasthan,71,840.63
+Cotton Stalk,475,Rajasthan,97,2215.96
+Cotton Stalk,2675,Rajasthan,98,13373.82
+Cotton Stalk,4600,Rajasthan,74,21797.79
+Cotton Stalk,1975,Rajasthan,78,9193.0
+Cotton Stalk,950,Rajasthan,85,4799.7
+Cotton Stalk,3975,Rajasthan,78,19055.81
+Cotton Stalk,3100,Rajasthan,89,15087.61
+Cotton Stalk,4975,Rajasthan,70,23420.75
+Cotton Stalk,600,Rajasthan,88,3048.22
+Cotton Stalk,575,Rajasthan,91,3055.4
+Cotton Stalk,3325,Rajasthan,67,15356.9
+Cotton Stalk,2175,Rajasthan,88,10660.62
+Cotton Stalk,4675,Rajasthan,92,23004.24
+Cotton Stalk,2950,Rajasthan,58,13741.35
+Cotton Stalk,3000,Rajasthan,91,14739.65
+Cotton Stalk,2050,Rajasthan,56,9757.02
+Cotton Stalk,4850,Madhya Pradesh,68,23038.21
+Cotton Stalk,2300,Madhya Pradesh,59,10650.47
+Cotton Stalk,525,Madhya Pradesh,85,2565.87
+Cotton Stalk,5000,Madhya Pradesh,63,24108.85
+Cotton Stalk,4225,Madhya Pradesh,81,21103.39
+Cotton Stalk,2950,Madhya Pradesh,79,14633.58
+Cotton Stalk,4325,Madhya Pradesh,89,21957.08
+Cotton Stalk,850,Madhya Pradesh,66,3952.8
+Cotton Stalk,900,Madhya Pradesh,69,4483.22
+Cotton Stalk,2000,Madhya Pradesh,84,9835.97
+Cotton Stalk,3500,Madhya Pradesh,79,16788.92
+Cotton Stalk,2300,Madhya Pradesh,64,11432.7
+Cotton Stalk,4725,Madhya Pradesh,62,23089.35
+Cotton Stalk,4025,Madhya Pradesh,56,18986.19
+Cotton Stalk,3900,Madhya Pradesh,57,18710.01
+Cotton Stalk,400,Madhya Pradesh,70,1852.85
+Cotton Stalk,1575,Madhya Pradesh,89,8137.99
+Cotton Stalk,450,Madhya Pradesh,63,2010.53
+Cotton Stalk,4775,Madhya Pradesh,91,23953.83
+Cotton Stalk,4400,Madhya Pradesh,75,21882.53
+Cotton Stalk,4325,Madhya Pradesh,88,21478.38
+Cotton Stalk,475,Madhya Pradesh,90,2592.16
+Cotton Stalk,1200,Madhya Pradesh,95,6004.77
+Cotton Stalk,400,Madhya Pradesh,77,2046.42
+Mustard Residue,3450,Punjab,75,13774.03
+Mustard Residue,2000,Punjab,79,8226.25
+Mustard Residue,1625,Punjab,69,6696.69
+Mustard Residue,3050,Punjab,58,12341.42
+Mustard Residue,3650,Punjab,88,14981.88
+Mustard Residue,1400,Punjab,76,5927.64
+Mustard Residue,2450,Punjab,60,9915.67
+Mustard Residue,425,Punjab,72,1789.36
+Mustard Residue,350,Punjab,59,1580.98
+Mustard Residue,4725,Punjab,97,19572.55
+Mustard Residue,2225,Punjab,74,8497.08
+Mustard Residue,1300,Punjab,62,5294.54
+Mustard Residue,1650,Punjab,93,6701.13
+Mustard Residue,1625,Punjab,90,6575.23
+Mustard Residue,3075,Punjab,89,12446.61
+Mustard Residue,2400,Punjab,87,9695.79
+Mustard Residue,4700,Punjab,85,18933.91
+Mustard Residue,1400,Punjab,78,5390.55
+Mustard Residue,1500,Punjab,64,6101.49
+Mustard Residue,3825,Punjab,92,15530.41
+Mustard Residue,1350,Punjab,76,5554.04
+Mustard Residue,1650,Punjab,86,7056.28
+Mustard Residue,2250,Punjab,71,8949.55
+Mustard Residue,4725,Punjab,96,19421.88
+Mustard Residue,4775,Haryana,77,20202.95
+Mustard Residue,3225,Haryana,66,13060.78
+Mustard Residue,4200,Haryana,58,17245.08
+Mustard Residue,575,Haryana,97,2139.86
+Mustard Residue,975,Haryana,95,4325.33
+Mustard Residue,150,Haryana,68,527.1
+Mustard Residue,4050,Haryana,95,17213.22
+Mustard Residue,3175,Haryana,97,13194.2
+Mustard Residue,3625,Haryana,81,15394.31
+Mustard Residue,1850,Haryana,89,7351.86
+Mustard Residue,4550,Haryana,98,19769.9
+Mustard Residue,1225,Haryana,61,4933.74
+Mustard Residue,1625,Haryana,67,6465.34
+Mustard Residue,2350,Haryana,72,9314.81
+Mustard Residue,2675,Haryana,84,11535.84
+Mustard Residue,1525,Haryana,74,6518.22
+Mustard Residue,4275,Haryana,96,17769.52
+Mustard Residue,2525,Haryana,79,10190.39
+Mustard Residue,150,Haryana,65,863.55
+Mustard Residue,4225,Haryana,76,17746.07
+Mustard Residue,700,Haryana,88,2722.13
+Mustard Residue,4525,Haryana,91,18840.19
+Mustard Residue,575,Haryana,98,2701.44
+Mustard Residue,3700,Haryana,97,16300.74
+Mustard Residue,2100,Uttar Pradesh,56,8641.71
+Mustard Residue,4900,Uttar Pradesh,80,20549.2
+Mustard Residue,3700,Uttar Pradesh,70,15840.84
+Mustard Residue,4425,Uttar Pradesh,89,19430.83
+Mustard Residue,975,Uttar Pradesh,60,4396.7
+Mustard Residue,425,Uttar Pradesh,61,2014.76
+Mustard Residue,2275,Uttar Pradesh,93,10135.01
+Mustard Residue,2625,Uttar Pradesh,75,11164.5
+Mustard Residue,2975,Uttar Pradesh,86,12972.09
+Mustard Residue,2500,Uttar Pradesh,82,10888.82
+Mustard Residue,2525,Uttar Pradesh,60,10292.78
+Mustard Residue,1675,Uttar Pradesh,59,6824.23
+Mustard Residue,4650,Uttar Pradesh,95,20415.92
+Mustard Residue,2400,Uttar Pradesh,61,10458.28
+Mustard Residue,2925,Uttar Pradesh,78,12104.56
+Mustard Residue,650,Uttar Pradesh,66,2777.11
+Mustard Residue,3375,Uttar Pradesh,81,14349.65
+Mustard Residue,3625,Uttar Pradesh,60,15265.35
+Mustard Residue,2550,Uttar Pradesh,55,10552.35
+Mustard Residue,625,Uttar Pradesh,90,3010.04
+Mustard Residue,3750,Uttar Pradesh,88,16291.32
+Mustard Residue,975,Uttar Pradesh,72,4149.91
+Mustard Residue,500,Uttar Pradesh,65,2047.33
+Mustard Residue,3175,Uttar Pradesh,59,13588.27
+Mustard Residue,4700,Rajasthan,95,21097.74
+Mustard Residue,3025,Rajasthan,61,12747.92
+Mustard Residue,2625,Rajasthan,76,11254.0
+Mustard Residue,2200,Rajasthan,83,9956.81
+Mustard Residue,4250,Rajasthan,93,19032.45
+Mustard Residue,4525,Rajasthan,67,19307.15
+Mustard Residue,2625,Rajasthan,75,11650.45
+Mustard Residue,3225,Rajasthan,91,14104.53
+Mustard Residue,1875,Rajasthan,80,8561.11
+Mustard Residue,1375,Rajasthan,92,5810.11
+Mustard Residue,5000,Rajasthan,90,22685.78
+Mustard Residue,4625,Rajasthan,68,19869.1
+Mustard Residue,4525,Rajasthan,59,19333.62
+Mustard Residue,2700,Rajasthan,98,12210.59
+Mustard Residue,1625,Rajasthan,71,7163.14
+Mustard Residue,2500,Rajasthan,59,10757.84
+Mustard Residue,3825,Rajasthan,80,17058.6
+Mustard Residue,4525,Rajasthan,81,20053.09
+Mustard Residue,2400,Rajasthan,89,10909.85
+Mustard Residue,775,Rajasthan,70,3238.68
+Mustard Residue,4225,Rajasthan,94,19458.73
+Mustard Residue,4425,Rajasthan,96,20044.29
+Mustard Residue,2850,Rajasthan,61,12213.85
+Mustard Residue,3350,Rajasthan,88,14951.85
+Mustard Residue,1500,Madhya Pradesh,83,6766.71
+Mustard Residue,4425,Madhya Pradesh,92,19836.62
+Mustard Residue,250,Madhya Pradesh,85,1085.03
+Mustard Residue,625,Madhya Pradesh,62,2878.55
+Mustard Residue,2325,Madhya Pradesh,74,10617.3
+Mustard Residue,3425,Madhya Pradesh,85,15278.88
+Mustard Residue,4700,Madhya Pradesh,83,21177.81
+Mustard Residue,4625,Madhya Pradesh,62,20492.95
+Mustard Residue,775,Madhya Pradesh,98,3833.36
+Mustard Residue,4825,Madhya Pradesh,70,21436.61
+Mustard Residue,2200,Madhya Pradesh,90,10008.78
+Mustard Residue,2675,Madhya Pradesh,95,12462.33
+Mustard Residue,2850,Madhya Pradesh,80,13066.6
+Mustard Residue,1350,Madhya Pradesh,83,5996.63
+Mustard Residue,4600,Madhya Pradesh,68,20714.69
+Mustard Residue,500,Madhya Pradesh,91,2565.43
+Mustard Residue,1275,Madhya Pradesh,78,5715.6
+Mustard Residue,1775,Madhya Pradesh,97,8084.95
+Mustard Residue,4175,Madhya Pradesh,75,18670.03
+Mustard Residue,3850,Madhya Pradesh,62,17226.96
+Mustard Residue,4050,Madhya Pradesh,66,17855.27
+Mustard Residue,2000,Madhya Pradesh,94,9246.03
+Mustard Residue,2100,Madhya Pradesh,62,9026.78
+Mustard Residue,2475,Madhya Pradesh,64,10836.85
+Maize Stalk,975,Punjab,91,4502.58
+Maize Stalk,4150,Punjab,89,19959.02
+Maize Stalk,1200,Punjab,90,5696.22
+Maize Stalk,1275,Punjab,75,6046.25
+Maize Stalk,2375,Punjab,55,10729.0
+Maize Stalk,2550,Punjab,90,12285.55
+Maize Stalk,4475,Punjab,86,21754.35
+Maize Stalk,3225,Punjab,65,14922.82
+Maize Stalk,4950,Punjab,69,23217.4
+Maize Stalk,3525,Punjab,73,16768.09
+Maize Stalk,4850,Punjab,86,22951.17
+Maize Stalk,825,Punjab,72,4077.56
+Maize Stalk,2425,Punjab,89,11235.52
+Maize Stalk,4700,Punjab,83,22762.31
+Maize Stalk,750,Punjab,96,3472.81
+Maize Stalk,300,Punjab,83,1697.33
+Maize Stalk,650,Punjab,83,2801.64
+Maize Stalk,1600,Punjab,68,7482.81
+Maize Stalk,2325,Punjab,94,10983.66
+Maize Stalk,975,Punjab,68,4735.72
+Maize Stalk,3725,Punjab,77,17706.96
+Maize Stalk,1175,Punjab,75,5325.7
+Maize Stalk,3750,Punjab,72,17416.12
+Maize Stalk,4425,Punjab,61,20957.28
+Maize Stalk,2725,Haryana,58,12988.69
+Maize Stalk,900,Haryana,63,4481.46
+Maize Stalk,1675,Haryana,98,8146.38
+Maize Stalk,4125,Haryana,72,19773.31
+Maize Stalk,575,Haryana,95,3025.24
+Maize Stalk,2675,Haryana,87,13218.36
+Maize Stalk,2450,Haryana,84,11741.05
+Maize Stalk,100,Haryana,60,443.31
+Maize Stalk,4350,Haryana,77,21142.34
+Maize Stalk,2625,Haryana,68,12666.16
+Maize Stalk,3250,Haryana,72,15644.99
+Maize Stalk,3600,Haryana,91,18277.16
+Maize Stalk,2275,Haryana,98,10960.74
+Maize Stalk,4100,Haryana,84,20725.6
+Maize Stalk,1100,Haryana,83,5744.62
+Maize Stalk,2825,Haryana,67,13643.66
+Maize Stalk,4250,Haryana,74,21117.63
+Maize Stalk,1850,Haryana,60,8585.82
+Maize Stalk,2475,Haryana,97,11967.9
+Maize Stalk,2625,Haryana,95,13283.81
+Maize Stalk,1575,Haryana,82,7818.01
+Maize Stalk,100,Haryana,68,224.12
+Maize Stalk,1525,Haryana,88,7140.04
+Maize Stalk,4550,Haryana,76,22233.6
+Maize Stalk,2800,Uttar Pradesh,63,13541.59
+Maize Stalk,650,Uttar Pradesh,61,3123.12
+Maize Stalk,2000,Uttar Pradesh,63,10055.94
+Maize Stalk,950,Uttar Pradesh,96,4536.06
+Maize Stalk,3475,Uttar Pradesh,91,18013.87
+Maize Stalk,2900,Uttar Pradesh,77,14464.77
+Maize Stalk,1050,Uttar Pradesh,81,5208.08
+Maize Stalk,1475,Uttar Pradesh,60,6860.48
+Maize Stalk,875,Uttar Pradesh,92,4316.4
+Maize Stalk,2825,Uttar Pradesh,75,13761.54
+Maize Stalk,4225,Uttar Pradesh,60,20854.64
+Maize Stalk,4700,Uttar Pradesh,93,24396.22
+Maize Stalk,250,Uttar Pradesh,97,1059.29
+Maize Stalk,3975,Uttar Pradesh,87,20200.71
+Maize Stalk,4225,Uttar Pradesh,58,20596.04
+Maize Stalk,1625,Uttar Pradesh,86,8049.41
+Maize Stalk,4175,Uttar Pradesh,93,21802.78
+Maize Stalk,175,Uttar Pradesh,78,605.42
+Maize Stalk,3725,Uttar Pradesh,81,18887.49
+Maize Stalk,4975,Uttar Pradesh,85,24931.58
+Maize Stalk,200,Uttar Pradesh,92,863.76
+Maize Stalk,350,Uttar Pradesh,58,1609.07
+Maize Stalk,1925,Uttar Pradesh,95,9953.67
+Maize Stalk,2800,Uttar Pradesh,80,14227.58
+Maize Stalk,4025,Rajasthan,64,20249.02
+Maize Stalk,3350,Rajasthan,68,16460.04
+Maize Stalk,2175,Rajasthan,80,11324.55
+Maize Stalk,4250,Rajasthan,98,22098.74
+Maize Stalk,2875,Rajasthan,70,14476.27
+Maize Stalk,2875,Rajasthan,62,14521.42
+Maize Stalk,2075,Rajasthan,97,10978.51
+Maize Stalk,850,Rajasthan,55,4340.52
+Maize Stalk,1125,Rajasthan,86,5760.53
+Maize Stalk,4700,Rajasthan,71,23831.73
+Maize Stalk,1800,Rajasthan,62,8628.65
+Maize Stalk,2825,Rajasthan,72,14182.63
+Maize Stalk,3775,Rajasthan,95,19962.17
+Maize Stalk,2400,Rajasthan,58,12026.14
+Maize Stalk,2450,Rajasthan,65,12152.73
+Maize Stalk,3750,Rajasthan,98,19381.24
+Maize Stalk,3350,Rajasthan,55,17138.5
+Maize Stalk,1650,Rajasthan,57,8149.99
+Maize Stalk,1050,Rajasthan,66,5478.06
+Maize Stalk,3625,Rajasthan,96,18911.89
+Maize Stalk,2750,Rajasthan,75,13830.2
+Maize Stalk,2475,Rajasthan,62,12698.76
+Maize Stalk,1225,Rajasthan,69,6483.4
+Maize Stalk,2650,Rajasthan,59,13350.68
+Maize Stalk,2075,Madhya Pradesh,75,10944.69
+Maize Stalk,2450,Madhya Pradesh,67,12951.68
+Maize Stalk,4825,Madhya Pradesh,94,25925.04
+Maize Stalk,3250,Madhya Pradesh,67,16734.28
+Maize Stalk,1650,Madhya Pradesh,64,8563.11
+Maize Stalk,1575,Madhya Pradesh,89,8653.43
+Maize Stalk,150,Madhya Pradesh,76,906.39
+Maize Stalk,4800,Madhya Pradesh,74,25364.16
+Maize Stalk,1600,Madhya Pradesh,81,8121.1
+Maize Stalk,1000,Madhya Pradesh,72,5563.07
+Maize Stalk,3425,Madhya Pradesh,81,17847.16
+Maize Stalk,4875,Madhya Pradesh,60,24940.13
+Maize Stalk,4175,Madhya Pradesh,80,22275.82
+Maize Stalk,2875,Madhya Pradesh,97,15064.45
+Maize Stalk,1750,Madhya Pradesh,75,8960.66
+Maize Stalk,4800,Madhya Pradesh,75,25061.45
+Maize Stalk,575,Madhya Pradesh,67,3195.45
+Maize Stalk,775,Madhya Pradesh,64,4004.8
+Maize Stalk,2100,Madhya Pradesh,81,11081.04
+Maize Stalk,1425,Madhya Pradesh,83,7400.98
+Maize Stalk,850,Madhya Pradesh,60,4532.06
+Maize Stalk,4600,Madhya Pradesh,93,25148.1
+Maize Stalk,2175,Madhya Pradesh,64,11166.82
+Maize Stalk,2375,Madhya Pradesh,80,12612.64

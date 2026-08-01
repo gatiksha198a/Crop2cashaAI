@@ -50,6 +50,16 @@ uvicorn backend.main:app --reload
 
 Open `http://localhost:5173`. API documentation is at `http://localhost:8000/docs`.
 
+### Backend speech
+
+The FastAPI backend includes speech routes:
+
+- `POST /api/speech/transcribe`: upload mono 16-bit PCM WAV audio and receive text plus a Crop2Cash intent.
+- `POST /api/speech/intent`: send text and receive the matching app intent/route.
+- `POST /api/speech/speak`: send text and receive a WAV read-aloud response.
+
+Speech-to-text uses local Vosk models for offline operation. Place model folders in `backend/models/`, for example `backend/models/vosk-model-small-en-us-0.15` for English and `backend/models/vosk-model-small-hi-0.22` for Hindi. Text-to-speech uses the local OS voice through `pyttsx3`; Hindi and Punjabi output depends on voices installed on the machine.
+
 ## Production deployment
 
 Frontend on Vercel: import the repository, use `npm run build`, output `dist`, and set `VITE_API_URL` if the API is on another origin. The included rewrite supports SPA routes.

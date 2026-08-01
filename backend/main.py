@@ -1,9 +1,12 @@
 from contextlib import asynccontextmanager
 from typing import Literal
-from fastapi import FastAPI, UploadFile, File
+from pathlib import Path
+from fastapi import BackgroundTasks, FastAPI, UploadFile, File
 from fastapi.middleware.cors import CORSMiddleware
+from fastapi.responses import FileResponse
 from pydantic import BaseModel, Field
 from .database import init_db, rows, WASTES
+from .speech import detect_voice_intent, synthesize_speech, transcribe_upload
 
 @asynccontextmanager
 async def lifespan(_: FastAPI):
@@ -20,6 +23,10 @@ class ProfitRequest(BaseModel):
 
 class ChatRequest(BaseModel):
     message: str
+    language: Literal['en','hi','pa'] = 'en'
+
+class SpeechTextRequest(BaseModel):
+    text: str = Field(..., min_length=1, max_length=1000)
     language: Literal['en','hi','pa'] = 'en'
 
 IDEAS = {
@@ -59,6 +66,20 @@ def schemes(state: str='Punjab', category: str='All'): return rows('SELECT * FRO
 @app.get('/api/forecast')
 def forecast(product: str='Biomass'):
     return {'product':product,'series':[{'month':m,'demand':v} for m,v in zip(['Jan','Feb','Mar','Apr','May','Jun'],[62,68,65,76,82,91])],'next_month':91,'next_quarter':87,'annual_growth':18.4}
+
+@app.post('/api/speech/transcribe')
+async def speech_transcribe(file: UploadFile = File(...), language: Literal['en','hi','pa'] = 'en'):
+    return await transcribe_upload(file, language)
+
+@app.post('/api/speech/intent')
+def speech_intent(req: SpeechTextRequest):
+    return {'text':req.text,'language':req.language,**detect_voice_intent(req.text)}
+
+@app.post('/api/speech/speak')
+def speech_speak(req: SpeechTextRequest, background_tasks: BackgroundTasks):
+    output_path = synthesize_speech(req.text, req.language)
+    background_tasks.add_task(lambda path: Path(path).unlink(missing_ok=True), output_path)
+    return FileResponse(output_path, media_type='audio/wav', filename='crop2cashai-voice.wav')
 
 @app.post('/api/chatbot')
 def chatbot(req: ChatRequest):
