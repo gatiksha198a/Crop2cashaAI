@@ -1,3 +1,7 @@
 streamlit>=1.41,<1.42
+# Streamlit's built-in charts import Altair.  Pin 5.4.1 because newer 5.x
+# generated schema types are not compatible with the Python 3.14 runtime on
+# Streamlit Cloud.
+altair==5.4.1
 pandas>=2.2,<3
 pillow>=10,<12
